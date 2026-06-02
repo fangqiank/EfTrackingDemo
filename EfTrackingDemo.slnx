@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EfTrackingBenchmark/EfTrackingBenchmark.csproj" />
+  <Project Path="EfTrackingDemo/EfTrackingDemo.csproj" />
+</Solution>

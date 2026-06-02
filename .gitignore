@@ -1,0 +1,24 @@
+## Build results
+bin/
+obj/
+*.db
+*.db-wal
+*.db-shm
+
+## BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+results/
+
+## IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+## Claude
+CLAUDE.md
+.claude/
+
+## OS
+Thumbs.db
+.DS_Store

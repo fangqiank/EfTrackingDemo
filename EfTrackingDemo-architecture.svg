@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 7" refX="10" refY="3.5" markerWidth="10" markerHeight="7" orient="auto-start-reverse">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <rect in="SourceGraphic" rx="8" stroke-width="0"/>
+    </filter>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="slateGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="620" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="450" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">EfTrackingDemo Architecture</text>
+  <text x="450" y="58" text-anchor="middle" font-size="12" fill="#94a3b8">.NET 10 + EF Core + SQLite + BenchmarkDotNet</text>
+
+  <!-- ====== EfTrackingDemo Project Box ====== -->
+  <rect x="40" y="90" width="380" height="280" rx="10" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="6 3"/>
+  <rect x="52" y="80" width="160" height="22" rx="4" fill="#3b82f6"/>
+  <text x="132" y="95" text-anchor="middle" font-size="12" font-weight="600" fill="white">EfTrackingDemo</text>
+
+  <!-- Program.cs -->
+  <rect x="70" y="120" width="160" height="50" rx="8" fill="url(#blueGrad)" opacity="0.9"/>
+  <text x="150" y="142" text-anchor="middle" font-size="12" font-weight="600" fill="white">Program.cs</text>
+  <text x="150" y="158" text-anchor="middle" font-size="10" fill="#bfdbfe">Top-level statements</text>
+
+  <!-- AppDbContext -->
+  <rect x="70" y="195" width="160" height="50" rx="8" fill="url(#greenGrad)" opacity="0.9"/>
+  <text x="150" y="217" text-anchor="middle" font-size="12" font-weight="600" fill="white">AppDbContext.cs</text>
+  <text x="150" y="233" text-anchor="middle" font-size="10" fill="#a7f3d0">Primary constructor</text>
+
+  <!-- Customer Model -->
+  <rect x="260" y="195" width="140" height="50" rx="8" fill="url(#purpleGrad)" opacity="0.9"/>
+  <text x="330" y="217" text-anchor="middle" font-size="12" font-weight="600" fill="white">Customer.cs</text>
+  <text x="330" y="233" text-anchor="middle" font-size="10" fill="#ddd6fe">Id + Name</text>
+
+  <!-- Test Scenarios -->
+  <rect x="70" y="270" width="330" height="80" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="235" y="290" text-anchor="middle" font-size="11" font-weight="600" fill="#1e40af">3 Test Scenarios</text>
+  <text x="235" y="308" text-anchor="middle" font-size="10" fill="#3b82f6">1. AsTracking (default) - track &amp; update</text>
+  <text x="235" y="324" text-anchor="middle" font-size="10" fill="#3b82f6">2. AsNoTracking - read only, no update</text>
+  <text x="235" y="340" text-anchor="middle" font-size="10" fill="#3b82f6">3. Performance comparison (100 queries)</text>
+
+  <!-- Arrows: Demo -->
+  <line x1="150" y1="170" x2="150" y2="195" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="230" y1="220" x2="260" y2="220" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="150" y1="245" x2="150" y2="270" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- ====== EfTrackingBenchmark Project Box ====== -->
+  <rect x="460" y="90" width="400" height="280" rx="10" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 3"/>
+  <rect x="472" y="80" width="190" height="22" rx="4" fill="#f59e0b"/>
+  <text x="567" y="95" text-anchor="middle" font-size="12" font-weight="600" fill="white">EfTrackingBenchmark</text>
+
+  <!-- Program.cs (Benchmark) -->
+  <rect x="480" y="120" width="160" height="50" rx="8" fill="url(#orangeGrad)" opacity="0.9"/>
+  <text x="560" y="142" text-anchor="middle" font-size="12" font-weight="600" fill="white">Program.cs</text>
+  <text x="560" y="158" text-anchor="middle" font-size="10" fill="#fef3c7">BenchmarkDotNet runner</text>
+
+  <!-- EfTrackingBenchmarks -->
+  <rect x="480" y="195" width="170" height="50" rx="8" fill="url(#orangeGrad)" opacity="0.9"/>
+  <text x="565" y="212" text-anchor="middle" font-size="11" font-weight="600" fill="white">EfTrackingBenchmarks</text>
+  <text x="565" y="230" text-anchor="middle" font-size="9" fill="#fef3c7">5 methods x 3 params</text>
+
+  <!-- QuickTest -->
+  <rect x="680" y="195" width="150" height="50" rx="8" fill="url(#orangeGrad)" opacity="0.7"/>
+  <text x="755" y="217" text-anchor="middle" font-size="12" font-weight="600" fill="white">QuickTest.cs</text>
+  <text x="755" y="233" text-anchor="middle" font-size="10" fill="#fef3c7">Fast validation</text>
+
+  <!-- Customer Model (Benchmark) -->
+  <rect x="480" y="270" width="140" height="45" rx="8" fill="url(#purpleGrad)" opacity="0.9"/>
+  <text x="550" y="290" text-anchor="middle" font-size="12" font-weight="600" fill="white">Customer.cs</text>
+  <text x="550" y="304" text-anchor="middle" font-size="9" fill="#ddd6fe">Id+Name+Email+Phone+CreatedAt</text>
+
+  <!-- AppDbContext (Benchmark) -->
+  <rect x="650" y="270" width="170" height="45" rx="8" fill="url(#greenGrad)" opacity="0.9"/>
+  <text x="735" y="290" text-anchor="middle" font-size="12" font-weight="600" fill="white">AppDbContext.cs</text>
+  <text x="735" y="304" text-anchor="middle" font-size="9" fill="#a7f3d0">OnModelCreating indexes</text>
+
+  <!-- Arrows: Benchmark -->
+  <line x1="560" y1="170" x2="560" y2="195" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="565" y1="245" x2="550" y2="270" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="565" y1="245" x2="735" y2="270" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="640" y1="220" x2="680" y2="220" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- ProjectReference arrow -->
+  <rect x="420" y="155" width="50" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="445" y="170" text-anchor="middle" font-size="8" font-weight="600" fill="#64748b">ref</text>
+
+  <!-- ====== Database Layer ====== -->
+  <rect x="200" y="410" width="500" height="70" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- SQLite icon -->
+  <rect x="220" y="425" width="40" height="40" rx="6" fill="url(#slateGrad)"/>
+  <text x="240" y="450" text-anchor="middle" font-size="10" font-weight="700" fill="white">DB</text>
+  <text x="290" y="440" font-size="13" font-weight="600" fill="#334155">SQLite Database</text>
+  <text x="290" y="458" font-size="10" fill="#64748b">EnsureCreated() + Seed data (1000 rows) | Temporary per benchmark run</text>
+
+  <!-- DB arrows -->
+  <line x1="150" y1="350" x2="300" y2="410" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="4 2"/>
+  <line x1="660" y1="315" x2="550" y2="410" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="4 2"/>
+
+  <!-- ====== Key Insights Box ====== -->
+  <rect x="40" y="510" width="820" height="90" rx="10" fill="#fefce8" stroke="#fbbf24" stroke-width="1"/>
+  <text x="450" y="535" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">Key Findings</text>
+  <text x="450" y="555" text-anchor="middle" font-size="11" fill="#78350f">AsNoTracking is 7-33% faster than AsTracking on simple queries (greater advantage at higher row counts)</text>
+  <text x="450" y="575" text-anchor="middle" font-size="11" fill="#78350f">Complex queries (Where + OrderBy + Select): tracking overhead is negligible vs SQL execution cost</text>
+  <text x="450" y="592" text-anchor="middle" font-size="11" fill="#78350f">AsNoTrackingWithIdentityResolution: slower than AsTracking at scale due to identity dictionary overhead</text>
+</svg>
